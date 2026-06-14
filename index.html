@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="game-wrapper">
+
+    <div class="game-title">🐍 SNAKE</div>
+    <div class="game-subtitle">Linked List & Array Implementation</div>
+
+    <div class="stats-bar">
+      <div class="stat-box">
+        <div class="stat-label">Score</div>
+        <div class="stat-value" id="score">000</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Level</div>
+        <div class="stat-value" id="level">01</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Best</div>
+        <div class="stat-value" id="best">000</div>
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas"></canvas>
+
+      <div id="overlay">
+        <h2 id="overlayTitle">🐍 SNAKE</h2>
+        <p id="overlayMsg">Press START to play</p>
+        <p id="finalScore"></p>
+      </div>
+
+    </div>
+
+    <div class="controls-row">
+      <button id="startBtn">▶ START</button>
+      <button id="pauseBtn">⏸ PAUSE</button>
+      <button id="resetBtn">↺ RESET</button>
+    </div>
+
+    <div class="key-hint">↑ ↓ ← → arrow keys to move</div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
